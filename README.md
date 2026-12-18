@@ -1,7 +1,7 @@
 <h2 align="center">📌 About Me</h2>
 
 <p align="center">
-  데스크톱 / 백엔드 / 데이터엔지니어링 <br/>
+  네트워크 엔지니어 <br/>
   pp2lycee@g.skku.edu
 </p>
 
@@ -16,7 +16,7 @@
 <h2 align="center">🗂️ Timeline</h2>
 
 <p align="center">
-  💻 Network Engineer (2026.12 ~)
+  🗼 Network Engineer (2026.12 ~) <br/>
   🏢 <strong>모트렉스(인턴)</strong> — Data Engineer (2025.12 ~ 2026.02) <br/>
   💼 <strong>전능아이티(산업기능요원)</strong> — Desktop Software Engineer (2023.06 ~ 2025.07) <br/>
   💻 <strong>메트릭스튜디오(인턴)</strong> — Data Engineer (2023.02 ~ 2023.06)
