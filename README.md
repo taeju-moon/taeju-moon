@@ -1,7 +1,6 @@
 <h2 align="center">📌 About Me</h2>
 
 <p align="center">
-  Network Engineer <br/>
   taeju.moon@kt.com
 </p>
 
