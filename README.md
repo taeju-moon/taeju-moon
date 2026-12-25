@@ -2,7 +2,7 @@
 
 <p align="center">
   Network Engineer <br/>
-  pp2lycee@g.skku.edu
+  taeju.moon@kt.com
 </p>
 
 
